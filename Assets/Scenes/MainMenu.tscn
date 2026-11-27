@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://dgjqawqyheesb"]
+
+[ext_resource type="Script" uid="uid://kn0kondrd68c" path="res://Assets/Scripts/Controller/MainMenuController.cs" id="1_m0f51"]
+[ext_resource type="Texture2D" uid="uid://8wrryro71w6d" path="res://Assets/Images/MainMenu/CozyAnimalCafeMenu.svg" id="2_o1tui"]
+[ext_resource type="Texture2D" uid="uid://h2n3gdiorphs" path="res://Assets/Images/MainMenu/GameLogo.png" id="3_q5p6k"]
+[ext_resource type="Texture2D" uid="uid://c1d6r1rl1p4ql" path="res://Assets/Images/MainMenu/PlayButton.png" id="4_eqyh1"]
+[ext_resource type="Texture2D" uid="uid://dxtyv4hdbxosm" path="res://Assets/Images/MainMenu/PlayButtonHover.png" id="5_ho3wo"]
+[ext_resource type="Texture2D" uid="uid://c06w5ac42nfqk" path="res://Assets/Images/MainMenu/SettingButton.png" id="6_ho3wo"]
+[ext_resource type="Texture2D" uid="uid://cnif8ml4stxf1" path="res://Assets/Images/MainMenu/SettingButtonHover.png" id="7_i2ox8"]
+[ext_resource type="Texture2D" uid="uid://cepuk2rrp55gp" path="res://Assets/Images/MainMenu/HistoryButton.png" id="7_o1tui"]
+[ext_resource type="Texture2D" uid="uid://cjbvbpk0jd8ee" path="res://Assets/Images/MainMenu/QuitButton.png" id="8_q5p6k"]
+[ext_resource type="Texture2D" uid="uid://cv1k1nij3rx74" path="res://Assets/Images/MainMenu/HistoryButtonHover.png" id="9_d6kuf"]
+[ext_resource type="Texture2D" uid="uid://b1wpuoku785m7" path="res://Assets/Images/MainMenu/QuitButtonHover.png" id="11_rjmp8"]
+
+[node name="MainMenu" type="Node2D" unique_id=456070581]
+script = ExtResource("1_m0f51")
+
+[node name="MainBackground" type="TextureRect" parent="." unique_id=945590715]
+offset_right = 1680.0
+offset_bottom = 944.0
+texture = ExtResource("2_o1tui")
+stretch_mode = 6
+
+[node name="MenuContainer" type="VBoxContainer" parent="MainBackground" unique_id=1718599589]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -200.0
+offset_right = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+theme_override_constants/separation = 30
+
+[node name="GameLogo" type="TextureRect" parent="MainBackground/MenuContainer" unique_id=930333674]
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 2
+offset_transform_scale = Vector2(0.3, 0.3)
+texture = ExtResource("3_q5p6k")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainBackground/MenuContainer" unique_id=1066194259]
+propagate_maximum_size = false
+layout_mode = 2
+theme_override_constants/separation = -150
+alignment = 1
+
+[node name="PlayButton" type="TextureButton" parent="MainBackground/MenuContainer/HBoxContainer" unique_id=1679998634]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+texture_normal = ExtResource("4_eqyh1")
+texture_pressed = ExtResource("5_ho3wo")
+texture_hover = ExtResource("5_ho3wo")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="SettingButton" type="TextureButton" parent="MainBackground/MenuContainer/HBoxContainer" unique_id=838021259]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+texture_normal = ExtResource("6_ho3wo")
+texture_pressed = ExtResource("7_i2ox8")
+texture_hover = ExtResource("7_i2ox8")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MainBackground/MenuContainer" unique_id=1029887442]
+propagate_maximum_size = false
+layout_mode = 2
+theme_override_constants/separation = -150
+alignment = 1
+
+[node name="HistoryButton" type="TextureButton" parent="MainBackground/MenuContainer/HBoxContainer2" unique_id=1523355279]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+toggle_mode = true
+texture_normal = ExtResource("7_o1tui")
+texture_pressed = ExtResource("9_d6kuf")
+texture_hover = ExtResource("9_d6kuf")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="QuitButton" type="TextureButton" parent="MainBackground/MenuContainer/HBoxContainer2" unique_id=739618809]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+texture_normal = ExtResource("8_q5p6k")
+texture_pressed = ExtResource("11_rjmp8")
+texture_hover = ExtResource("11_rjmp8")
+ignore_texture_size = true
+stretch_mode = 5

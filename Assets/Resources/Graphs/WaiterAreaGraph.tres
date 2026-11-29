@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="AreaGraphDefinition" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://Assets/Scripts/Definitions/AreaGraphDefinition.cs" id="1_graph"]
+[ext_resource type="Script" path="res://Assets/Scripts/Definitions/AreaConnectionDefinition.cs" id="2_conn"]
+
+[sub_resource type="Resource" id="Resource_waiter_kitchen_indoor"]
+script = ExtResource("2_conn")
+FromAreaId = "Kitchen"
+ToAreaId = "Indoor"
+Cost = 120.0
+Bidirectional = true
+
+[sub_resource type="Resource" id="Resource_waiter_indoor_outdoor"]
+script = ExtResource("2_conn")
+FromAreaId = "Indoor"
+ToAreaId = "Outdoor"
+Cost = 150.0
+Bidirectional = true
+
+[sub_resource type="Resource" id="Resource_waiter_outdoor_garden"]
+script = ExtResource("2_conn")
+FromAreaId = "Outdoor"
+ToAreaId = "Garden"
+Cost = 200.0
+Bidirectional = true
+
+[sub_resource type="Resource" id="Resource_waiter_kitchen_outdoor"]
+script = ExtResource("2_conn")
+FromAreaId = "Kitchen"
+ToAreaId = "Outdoor"
+Cost = 300.0
+Bidirectional = true
+
+[resource]
+script = ExtResource("1_graph")
+GraphName = "WaiterAreaGraph"
+Connections = Array[ExtResource("2_conn")]([SubResource("Resource_waiter_kitchen_indoor"), SubResource("Resource_waiter_indoor_outdoor"), SubResource("Resource_waiter_outdoor_garden"), SubResource("Resource_waiter_kitchen_outdoor")])

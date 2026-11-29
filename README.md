@@ -15,12 +15,16 @@
     - Audios: Âm thanh
     - Fonts: Phông chữ
     - Images: Hình ảnh & Giao diện
-    - Scences: Khung cảnh(Thể hiện dưới dạng cây)
-    - Scripts: Đối tượng, Dịch vụ & Tệp kịch bản
+    - Resources: Resource .tres (cấu hình và 2 graph đường đi khách/phục vụ)
+    - Scenes: Khung cảnh
+    - Scripts: Tách 3 lớp Definitions / Domain / Entities.
         - Controller: Script điều khiển cho các Khung cảnh.
-        - DTOs(Database Transfer Object): Hỗ trợ truyền dữ liệu và truy vấn Database.
-        - Models: Các Class/Giao diện.
-        - Service: Các dịch vụ cung cấp dựa trên các Models.
+        - Definitions: Định nghĩa đối tượng và luật chơi
+        - Domain
+        - Entities
+        - Interfaces
+        - Services
+        - DTOs
 - Infrastructure: Cấu hình và Hạ tầng khác.
     - Persistence: Thiết lập Database.
         - Context: DBContext - XD và Thiết lập mô hình CSDL bằng gói NuGet Microsoft.EntityFramework.Core.

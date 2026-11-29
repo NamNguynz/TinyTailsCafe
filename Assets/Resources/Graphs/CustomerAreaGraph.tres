@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="AreaGraphDefinition" load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://Assets/Scripts/Definitions/AreaGraphDefinition.cs" id="1_graph"]
+[ext_resource type="Script" path="res://Assets/Scripts/Definitions/AreaConnectionDefinition.cs" id="2_conn"]
+
+[sub_resource type="Resource" id="Resource_customer_entrance_indoor"]
+script = ExtResource("2_conn")
+FromAreaId = "Entrance"
+ToAreaId = "Indoor"
+Cost = 100.0
+Bidirectional = true
+
+[sub_resource type="Resource" id="Resource_customer_indoor_outdoor"]
+script = ExtResource("2_conn")
+FromAreaId = "Indoor"
+ToAreaId = "Outdoor"
+Cost = 150.0
+Bidirectional = true
+
+[sub_resource type="Resource" id="Resource_customer_outdoor_garden"]
+script = ExtResource("2_conn")
+FromAreaId = "Outdoor"
+ToAreaId = "Garden"
+Cost = 200.0
+Bidirectional = true
+
+[resource]
+script = ExtResource("1_graph")
+GraphName = "CustomerAreaGraph"
+Connections = Array[ExtResource("2_conn")]([SubResource("Resource_customer_entrance_indoor"), SubResource("Resource_customer_indoor_outdoor"), SubResource("Resource_customer_outdoor_garden")])

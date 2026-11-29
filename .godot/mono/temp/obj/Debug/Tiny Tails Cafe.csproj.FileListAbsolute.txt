@@ -1,0 +1,18 @@
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\bin\Debug\Tiny Tails Cafe.deps.json
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\bin\Debug\Tiny Tails Cafe.runtimeconfig.json
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\bin\Debug\Tiny Tails Cafe.dll
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\bin\Debug\Tiny Tails Cafe.pdb
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\bin\Debug\GodotSharp.dll
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\obj\Debug\Tiny Tails Cafe.csproj.AssemblyReference.cache
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\obj\Debug\Tiny Tails Cafe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\obj\Debug\Tiny Tails Cafe.AssemblyInfoInputs.cache
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\obj\Debug\Tiny Tails Cafe.AssemblyInfo.cs
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\obj\Debug\Tiny Tails Cafe.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\obj\Debug\Tiny Tails Cafe.sourcelink.json
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\obj\Debug\Tiny Tai.0156402D.Up2Date
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\obj\Debug\Tiny Tails Cafe.dll
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\obj\Debug\refint\Tiny Tails Cafe.dll
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\obj\Debug\Tiny Tails Cafe.pdb
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\obj\Debug\Tiny Tails Cafe.genruntimeconfig.cache
+C:\Users\ACER\Desktop\TinyTailsCafeGameProject\.godot\mono\temp\obj\Debug\ref\Tiny Tails Cafe.dll
